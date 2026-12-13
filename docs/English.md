@@ -2,11 +2,17 @@
 
 # FinBar · 摸鱼条
 
-A springy, fading gesture indicator for Xiaomi 14. Drag on the illustrated sea to try a preset, tune motion and contrast, then save up to five profiles. The panel is in Simplified Chinese.
+A springy, fading gesture indicator for HyperOS. Drag on the illustrated sea to try a preset, tune motion and contrast, then save up to five profiles. The panel is in Simplified Chinese.
 
 [Download the signed APK](https://github.com/Zenith-Angle/FinBar/releases/latest) · [中文](../README.md) · [MIT](../LICENSE)
 
-**Target** · Xiaomi 14 (houji), HyperOS 3 on Android 16, primary user, LSPosed. Other devices can preview the panel on Android 16 or later. The system integration checks for houji and SDK 36. Firmware changes may affect compatibility.
+## Compatibility
+
+**Tested on Xiaomi 14 (China)** · HyperOS 3 (`OS3.0.305.0.WNCCNXM`) · Android 16 · LSPosed
+
+We verified all four presets, live width and thickness changes, edge-only wake, light and dark backgrounds, and spring motion on the phone. With the 浪花 preset, the system indicator shrank from 336 to 290 pixels during a drag and returned to its original width on release.
+
+**v1.1.0** enables system integration on [Xiaomi 14 (`houji`) running Android 16](https://github.com/Zenith-Angle/FinBar/blob/v1.1.0/src/LineFit.java#L33-L43). Other Xiaomi and Redmi phones running HyperOS 3 on Android 16 are potential porting targets if they share the same SystemUI drawing and touch callbacks. On those phones, v1.1.0 offers the in-app preview only. You can skip LSPosed setup and [request support](https://github.com/Zenith-Angle/FinBar/issues) with your model, codename and full firmware version.
 
 ![Panel on the Android 16 emulator](panel.png)
 

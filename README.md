@@ -4,7 +4,7 @@
 
 # 摸鱼条 · FinBar
 
-**给小米 14 的手势线一点弹性。按住会收缩，松开会回弹，读到下一段时它已悄悄隐去。**
+**给 HyperOS 的手势线一点弹性。按住会收缩，松开会回弹，读到下一段时它已悄悄隐去。**
 
 [![Release](https://img.shields.io/github/v/release/Zenith-Angle/FinBar?style=flat-square&color=2856df)](https://github.com/Zenith-Angle/FinBar/releases/latest)
 ![Android 16](https://img.shields.io/badge/Android-16-00786A?style=flat-square)
@@ -15,7 +15,18 @@
 
 </div>
 
-> **适配范围**　小米 14 国行 `houji` · HyperOS 3 · Android 16 · LSPosed。其他 Android 16 设备可以打开面板试手感，系统绘制仅在目标机型和 SDK 上启用。不同系统更新可能改变内部实现。
+## 机型与兼容性
+
+**小米 14 国行已通过真机实测** · HyperOS 3（`OS3.0.305.0.WNCCNXM`）· Android 16 · LSPosed
+
+在这台手机上，我们验证了四套预设、宽度和厚度实时调节、底边唤醒、深浅配色切换和拖动回弹。使用「浪花」预设时，拖动会让手势线从 336 像素收缩到 290 像素，松手后恢复原宽。
+
+| 设备 | 适配情况 |
+| --- | --- |
+| 小米 14（`houji`）· Android 16 | v1.1.0 开放系统手势线定制，实测版本见上 |
+| 其他搭载 HyperOS 3 / Android 16 的小米、Redmi 手机 | 若沿用相同的手势线绘制和触控接口，预计可移植。v1.1.0 仅可体验应用内预览 |
+
+想了解自己的机型能否适配？欢迎在 [Issues](https://github.com/Zenith-Angle/FinBar/issues) 留下机型、设备代号和完整系统版本。当前版本会[检查设备代号和 Android 版本](https://github.com/Zenith-Angle/FinBar/blob/v1.1.0/src/LineFit.java#L33-L43)，其他机型暂时无需勾选 LSPosed 作用域。
 
 ## 从一条线开始
 
