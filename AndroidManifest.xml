@@ -1,0 +1,21 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="local.ui.linefit" android:versionName="1.1.0" android:versionCode="2">
+    <uses-sdk android:minSdkVersion="36" android:targetSdkVersion="36" />
+    <application android:label="摸鱼条" android:allowBackup="false" android:icon="@mipmap/fin"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposedminversion" android:value="82" />
+        <meta-data android:name="xposeddescription" android:value="FinBar · 调整手势线外观、跟随、弹性和显隐节奏" />
+        <meta-data android:name="xposedscope" android:resource="@array/targets" />
+        <provider android:name=".Palette" android:authorities="local.ui.linefit.palette"
+            android:directBootAware="true" android:exported="true" />
+        <activity android:name=".Sample" android:exported="false" />
+        <activity android:name=".Panel" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
